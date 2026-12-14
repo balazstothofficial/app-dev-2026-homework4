@@ -114,7 +114,7 @@ fun ShopScreen(
                 Shop -> itemList(
                     uiItems = state.uiItems,
                     shape = rowShape,
-                    onAddToCart = { id -> viewModel.addToCart(id) }
+                    onAddToCart = viewModel::addToCart
                 )
 
                 Cart -> cartList(
